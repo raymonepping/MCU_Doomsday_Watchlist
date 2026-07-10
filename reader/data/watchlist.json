@@ -34,8 +34,8 @@
     "noTimelineNote": "No timeline note available."
   },
   "generatedFrom": "../docs/mcu-doomsday-watchlist_us.md",
-  "generatedAt": "2026-05-04T00:00:00.000000Z",
-  "count": 64,
+  "generatedAt": "2026-05-04T16:30:00.000000Z",
+  "count": 71,
   "bonusCount": 3,
   "items": [
     {
@@ -52,12 +52,14 @@
       "officialUrl": "https://www.marvel.com/movies/iron-man",
       "imageUrl": "https://cdn.marvel.com/content/2x/ironman_lob_crd_01_4.jpg",
       "localImage": "./assets/posters/01.jpg",
-      "chronologicalOrder": 3,
+      "chronologicalOrder": 9,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2008-05-02"
+      "releaseDate": "2008-05-02",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "ESSENTIAL"
     },
     {
       "key": "2",
@@ -73,12 +75,14 @@
       "officialUrl": "https://www.marvel.com/movies/the-incredible-hulk",
       "imageUrl": "https://cdn.marvel.com/content/2x/theincrediblehulk_lob_crd_03.jpg",
       "localImage": "./assets/posters/02.jpg",
-      "chronologicalOrder": 4,
+      "chronologicalOrder": 11,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2008-06-13"
+      "releaseDate": "2008-06-13",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "3",
@@ -94,12 +98,14 @@
       "officialUrl": "https://www.marvel.com/movies/iron-man-2",
       "imageUrl": "https://cdn.marvel.com/content/2x/ironman2_lob_crd_01_4.jpg",
       "localImage": "./assets/posters/03.jpg",
-      "chronologicalOrder": 5,
+      "chronologicalOrder": 10,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2010-05-07"
+      "releaseDate": "2010-05-07",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "4",
@@ -115,12 +121,14 @@
       "officialUrl": "https://www.marvel.com/movies/thor",
       "imageUrl": "https://cdn.marvel.com/content/2x/thor_lob_crd_01_1.jpg",
       "localImage": "./assets/posters/04.jpg",
-      "chronologicalOrder": 6,
+      "chronologicalOrder": 12,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2011-05-06"
+      "releaseDate": "2011-05-06",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "5",
@@ -136,12 +144,14 @@
       "officialUrl": "https://www.marvel.com/movies/captain-america-the-first-avenger",
       "imageUrl": "https://cdn.marvel.com/content/2x/captainamericathefirstavenger_lob_crd_01_0.jpg",
       "localImage": "./assets/posters/05.jpg",
-      "chronologicalOrder": 1,
+      "chronologicalOrder": 5,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2011-07-22"
+      "releaseDate": "2011-07-22",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "ESSENTIAL"
     },
     {
       "key": "6",
@@ -157,12 +167,14 @@
       "officialUrl": "https://www.marvel.com/movies/the-avengers",
       "imageUrl": "https://cdn.marvel.com/content/2x/theavengers_lob_crd_03_0.jpg",
       "localImage": "./assets/posters/06.jpg",
-      "chronologicalOrder": 7,
+      "chronologicalOrder": 13,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2012-05-04"
+      "releaseDate": "2012-05-04",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "ESSENTIAL"
     },
     {
       "key": "7",
@@ -178,12 +190,14 @@
       "officialUrl": "https://www.marvel.com/movies/iron-man-3",
       "imageUrl": "https://cdn.marvel.com/content/2x/ironman3_lob_crd_01_11.jpg",
       "localImage": "./assets/posters/07.jpg",
-      "chronologicalOrder": 8,
+      "chronologicalOrder": 14,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2013-05-03"
+      "releaseDate": "2013-05-03",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "8",
@@ -199,12 +213,14 @@
       "officialUrl": "https://www.marvel.com/movies/thor-the-dark-world",
       "imageUrl": "https://cdn.marvel.com/content/2x/thorthedarkworld_lob_crd_02.jpg",
       "localImage": "./assets/posters/08.jpg",
-      "chronologicalOrder": 9,
+      "chronologicalOrder": 16,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2013-11-08"
+      "releaseDate": "2013-11-08",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "9",
@@ -220,12 +236,14 @@
       "officialUrl": "https://www.marvel.com/movies/captain-america-the-winter-soldier",
       "imageUrl": "https://cdn.marvel.com/content/2x/captainamericathewintersoldier_lob_crd_01_2.jpg",
       "localImage": "./assets/posters/09.jpg",
-      "chronologicalOrder": 10,
+      "chronologicalOrder": 17,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2014-04-04"
+      "releaseDate": "2014-04-04",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "10",
@@ -241,12 +259,14 @@
       "officialUrl": "https://www.marvel.com/movies/guardians-of-the-galaxy",
       "imageUrl": "https://cdn.marvel.com/content/2x/guardiansofthegalaxy_lob_crd_03_0.jpg",
       "localImage": "./assets/posters/10.jpg",
-      "chronologicalOrder": 11,
+      "chronologicalOrder": 18,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2014-08-01"
+      "releaseDate": "2014-08-01",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "11",
@@ -262,12 +282,14 @@
       "officialUrl": "https://www.marvel.com/movies/avengers-age-of-ultron",
       "imageUrl": "https://cdn.marvel.com/content/2x/avengersageofultron_lob_crd_03_0.jpg",
       "localImage": "./assets/posters/11.jpg",
-      "chronologicalOrder": 12,
+      "chronologicalOrder": 22,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2015-05-01"
+      "releaseDate": "2015-05-01",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "ESSENTIAL"
     },
     {
       "key": "12",
@@ -283,12 +305,14 @@
       "officialUrl": "https://www.marvel.com/movies/ant-man",
       "imageUrl": "https://cdn.marvel.com/content/2x/ant-man_lob_crd_01_9.jpg",
       "localImage": "./assets/posters/12.jpg",
-      "chronologicalOrder": 13,
+      "chronologicalOrder": 23,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2015-07-17"
+      "releaseDate": "2015-07-17",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "13",
@@ -304,12 +328,14 @@
       "officialUrl": "https://www.marvel.com/movies/captain-america-civil-war",
       "imageUrl": "https://cdn.marvel.com/content/2x/captainamericacivilwar_lob_crd_01_10.jpg",
       "localImage": "./assets/posters/13.jpg",
-      "chronologicalOrder": 14,
+      "chronologicalOrder": 26,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2016-05-06"
+      "releaseDate": "2016-05-06",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "ESSENTIAL"
     },
     {
       "key": "14",
@@ -325,12 +351,14 @@
       "officialUrl": "https://www.marvel.com/movies/doctor-strange",
       "imageUrl": "https://cdn.marvel.com/content/2x/doctorstrange_lob_mas_hlf_01_4.jpg",
       "localImage": "./assets/posters/14.jpg",
-      "chronologicalOrder": 16,
+      "chronologicalOrder": 31,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2016-11-04"
+      "releaseDate": "2016-11-04",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "ESSENTIAL"
     },
     {
       "key": "15",
@@ -346,12 +374,14 @@
       "officialUrl": "https://www.marvel.com/movies/guardians-of-the-galaxy-vol-2",
       "imageUrl": "https://cdn.marvel.com/content/2x/guardiansofthegalaxyvol.2_lob_crd_01_0.jpg",
       "localImage": "./assets/posters/15.jpg",
-      "chronologicalOrder": 18,
+      "chronologicalOrder": 19,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2017-05-05"
+      "releaseDate": "2017-05-05",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "16",
@@ -367,13 +397,15 @@
       "officialUrl": "https://www.marvel.com/movies/spider-man-homecoming",
       "imageUrl": "https://cdn.marvel.com/content/2x/spider-manhomecoming_lob_mas_mob_02.jpg",
       "localImage": "./assets/posters/16.jpg",
-      "chronologicalOrder": 17,
+      "chronologicalOrder": 29,
       "saga": [
         "infinity-saga",
         "doomsday",
         "spider-man"
       ],
-      "releaseDate": "2017-07-07"
+      "releaseDate": "2017-07-07",
+      "earth": "Earth-96283",
+      "status": "Optional"
     },
     {
       "key": "17",
@@ -394,7 +426,9 @@
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2017-11-03"
+      "releaseDate": "2017-11-03",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "18",
@@ -410,12 +444,14 @@
       "officialUrl": "https://www.marvel.com/movies/black-panther",
       "imageUrl": "https://cdn.marvel.com/content/2x/blackpanther_lob_mas_mob_03.jpg",
       "localImage": "./assets/posters/18.jpg",
-      "chronologicalOrder": 15,
+      "chronologicalOrder": 32,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2018-02-16"
+      "releaseDate": "2018-02-16",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "19",
@@ -436,7 +472,9 @@
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2018-04-27"
+      "releaseDate": "2018-04-27",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "20",
@@ -457,7 +495,9 @@
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2018-07-06"
+      "releaseDate": "2018-07-06",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "21",
@@ -473,12 +513,14 @@
       "officialUrl": "https://www.marvel.com/movies/captain-marvel",
       "imageUrl": "https://cdn.marvel.com/content/2x/captainmarvel_lob_crd_06.jpg",
       "localImage": "./assets/posters/21.jpg",
-      "chronologicalOrder": 2.5,
+      "chronologicalOrder": 7,
       "saga": [
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2019-03-08"
+      "releaseDate": "2019-03-08",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "22",
@@ -499,7 +541,9 @@
         "infinity-saga",
         "doomsday"
       ],
-      "releaseDate": "2019-04-26"
+      "releaseDate": "2019-04-26",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "23",
@@ -521,7 +565,9 @@
         "doomsday",
         "spider-man"
       ],
-      "releaseDate": "2019-07-02"
+      "releaseDate": "2019-07-02",
+      "earth": "Earth-96283",
+      "status": "Optional"
     },
     {
       "key": "24",
@@ -542,7 +588,9 @@
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2021-01-15"
+      "releaseDate": "2021-01-15",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "25",
@@ -563,28 +611,9 @@
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2021-03-19"
-    },
-    {
-      "key": "26",
-      "title": "Loki — Season 1 & 2 ★",
-      "kind": "Series",
-      "runtime": "~10 hours",
-      "bonus": false,
-      "phase": 4,
-      "what": "A variant version of Loki is captured by the Time Variance Authority. He discovers the TVA is hiding far more than it lets on.",
-      "why": "The single most essential series for Doomsday. The TVA, the concept of variants, the Sacred Timeline, and what happens when timelines fall out of balance — all of it is explained here. Season 2 brings Loki to a sacrifice that fundamentally changes the structure of the multiverse. Loki is confirmed for Doomsday.",
-      "when": "Start of Block 3, before everything that follows.",
-      "who": "Tom Hiddleston as Loki, Owen Wilson as Mobius, Sophia Di Martino as Sylvie.",
-      "officialUrl": "https://www.marvel.com/tv-shows/loki",
-      "imageUrl": "https://cdn.marvel.com/content/2x/lokis2_lob_crd_03.jpg",
-      "localImage": "./assets/posters/26.jpg",
-      "chronologicalOrder": 33,
-      "saga": [
-        "multiverse-saga",
-        "doomsday"
-      ],
-      "releaseDate": "2021-06-09"
+      "releaseDate": "2021-03-19",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "27",
@@ -600,12 +629,14 @@
       "officialUrl": "https://www.marvel.com/movies/black-widow",
       "imageUrl": "https://cdn.marvel.com/content/prod/2x/blackwidow_lob_mas_mob_05.jpg",
       "localImage": "./assets/posters/27.jpg",
-      "chronologicalOrder": 32,
+      "chronologicalOrder": 27,
       "saga": [
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2021-07-09"
+      "releaseDate": "2021-07-09",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "28",
@@ -621,12 +652,14 @@
       "officialUrl": "https://www.marvel.com/movies/shang-chi-and-the-legend-of-the-ten-rings",
       "imageUrl": "https://cdn.marvel.com/content/2x/shangchi_lob_crd_07.jpg",
       "localImage": "./assets/posters/28.jpg",
-      "chronologicalOrder": 26,
+      "chronologicalOrder": 50,
       "saga": [
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2021-09-03"
+      "releaseDate": "2021-09-03",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "29",
@@ -635,19 +668,21 @@
       "runtime": "~4 hours",
       "bonus": false,
       "phase": 4,
-      "what": "Clint Barton tries to have a quiet Christmas in New York but is confronted with his past as Ronin. Kate Bishop forces her way into his life.",
-      "why": "Introduction of Kate Bishop as the next Hawkeye and one of the faces of the Young Avengers. Yelena Belova returns — her confrontation with Clint is emotionally charged and relevant to her character development heading into Thunderbolts.",
-      "when": "After Falcon & The Winter Soldier.",
-      "who": "Jeremy Renner as Clint Barton, Hailee Steinfeld as Kate Bishop, Florence Pugh as Yelena.",
+      "what": "Clint Barton tries to make it home for Christmas while Kate Bishop pulls him into the fallout from his Ronin past and the Tracksuit Mafia conflict in New York.",
+      "why": "This is where the Defenders corner starts re-entering the main MCU conversation. Wilson Fisk is revealed as the power behind Maya Lopez's side of the conflict, reconnecting Kingpin to the modern MCU before Echo and Daredevil: Born Again.",
+      "when": "2024 - After The Falcon and the Winter Soldier. Watch before Echo for Maya Lopez and Kingpin setup.",
+      "who": "Jeremy Renner as Clint Barton/Hawkeye, Hailee Steinfeld as Kate Bishop, Alaqua Cox as Maya Lopez/Echo, Vincent D'Onofrio as Wilson Fisk/Kingpin, Florence Pugh as Yelena Belova",
       "officialUrl": "https://www.marvel.com/tv-shows/hawkeye/1",
       "imageUrl": "https://cdn.marvel.com/content/2x/hawkeye_lob_crd_04.jpg",
       "localImage": "./assets/posters/29.jpg",
-      "chronologicalOrder": 27,
+      "chronologicalOrder": 53,
       "saga": [
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2021-11-24"
+      "releaseDate": "2021-11-24",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "30",
@@ -656,10 +691,10 @@
       "runtime": "2h 28m",
       "bonus": false,
       "phase": 4,
-      "what": "Peter asks Doctor Strange to cast a spell that makes the world forget who Spider-Man is. The spell goes wrong and opens the door to other universes.",
-      "why": "Reality fractures here for the first time as a direct result of human action — no cosmic entity, just a teenager botching a spell. This is the moment the multiverse shifts from theory to threat.",
-      "when": "After Moon Knight, before MoM.",
-      "who": "Tom Holland as Peter Parker, Benedict Cumberbatch as Strange, three generations of Spider-Man.",
+      "what": "Peter Parker asks Doctor Strange to make the world forget his identity, fracturing reality and pulling Spider-Man variants and villains into his universe.",
+      "why": "Besides being a major multiverse event, this is Matt Murdock's clean MCU-film bridge from the Netflix era. Charlie Cox appears as Peter's lawyer before Daredevil becomes central again in the street-level MCU.",
+      "when": "After the early post-Endgame stories and before Doctor Strange in the Multiverse of Madness. Watch as Matt Murdock's first modern MCU appearance.",
+      "who": "Tom Holland as Peter Parker/Spider-Man, Benedict Cumberbatch as Doctor Strange, Charlie Cox as Matt Murdock, Tobey Maguire and Andrew Garfield as Spider-Man variants",
       "officialUrl": "https://www.marvel.com/movies/spider-man-no-way-home",
       "imageUrl": "https://cdn.marvel.com/content/prod/2x/serenitynowtitle_mas_mob.jpg",
       "localImage": "./assets/posters/30.jpg",
@@ -669,7 +704,9 @@
         "doomsday",
         "spider-man"
       ],
-      "releaseDate": "2021-12-17"
+      "releaseDate": "2021-12-17",
+      "earth": "Earth-96283",
+      "status": "Optional"
     },
     {
       "key": "31",
@@ -685,8 +722,10 @@
       "officialUrl": "https://www.marvel.com/tv-shows/moon-knight/1",
       "imageUrl": "https://cdn.marvel.com/content/2x/moonknight_lob_crd_05.jpg",
       "localImage": "./assets/posters/31.jpg",
-      "chronologicalOrder": 28,
-      "releaseDate": "2022-03-30"
+      "chronologicalOrder": 54,
+      "releaseDate": "2022-03-30",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "32",
@@ -703,7 +742,9 @@
       "imageUrl": "https://cdn.marvel.com/content/2x/doctorstrangeinthemultiverseofmadness_lob_mas_mob_08b.jpg",
       "localImage": "./assets/posters/32.jpg",
       "chronologicalOrder": 30,
-      "releaseDate": "2022-05-06"
+      "releaseDate": "2022-05-06",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "33",
@@ -719,8 +760,10 @@
       "officialUrl": "https://www.marvel.com/movies/thor-love-and-thunder",
       "imageUrl": "https://cdn.marvel.com/content/2x/thorloveandthunder_lob_mas_mob_02.jpg",
       "localImage": "./assets/posters/33.jpg",
-      "chronologicalOrder": 31,
-      "releaseDate": "2022-07-08"
+      "chronologicalOrder": 59,
+      "releaseDate": "2022-07-08",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "34",
@@ -737,7 +780,9 @@
       "imageUrl": "https://cdn.marvel.com/content/2x/blackpantherwakandaforever_lob_mas_mob_04.jpg",
       "localImage": "./assets/posters/34.jpg",
       "chronologicalOrder": 35,
-      "releaseDate": "2022-11-11"
+      "releaseDate": "2022-11-11",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "35",
@@ -753,8 +798,10 @@
       "officialUrl": "https://www.marvel.com/movies/ant-man-and-the-wasp-quantumania",
       "imageUrl": "https://cdn.marvel.com/content/2x/antmanandthewaspquantumania_lob_mas_mob_04.jpg",
       "localImage": "./assets/posters/35.jpg",
-      "chronologicalOrder": 34,
-      "releaseDate": "2023-02-17"
+      "chronologicalOrder": 63,
+      "releaseDate": "2023-02-17",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "36",
@@ -770,8 +817,10 @@
       "officialUrl": "https://www.marvel.com/movies/the-marvels",
       "imageUrl": "https://cdn.marvel.com/content/2x/themarvels_lob_mas_mob_03.jpg",
       "localImage": "./assets/posters/36.jpg",
-      "chronologicalOrder": 36,
-      "releaseDate": "2023-11-10"
+      "chronologicalOrder": 66,
+      "releaseDate": "2023-11-10",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "37",
@@ -792,7 +841,9 @@
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2024-07-26"
+      "releaseDate": "2024-07-26",
+      "earth": "Multiverse",
+      "status": "Optional"
     },
     {
       "key": "38",
@@ -809,7 +860,9 @@
       "imageUrl": "https://cdn.marvel.com/content/2x/captainamericabravenewworld_lob_mas_mob_03.jpg",
       "localImage": "./assets/posters/38.jpg",
       "chronologicalOrder": 38,
-      "releaseDate": "2025-02-14"
+      "releaseDate": "2025-02-14",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "39",
@@ -826,7 +879,9 @@
       "imageUrl": "https://cdn.marvel.com/content/2x/thenewavengers_lob_mas_mob_02.jpg",
       "localImage": "./assets/posters/39.jpg",
       "chronologicalOrder": 39,
-      "releaseDate": "2025-05-02"
+      "releaseDate": "2025-05-02",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "40",
@@ -847,11 +902,13 @@
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2025-07-25"
+      "releaseDate": "2025-07-25",
+      "earth": "Earth-828",
+      "status": "Optional"
     },
     {
       "key": "41",
-      "title": "Wonder Man",
+      "title": "Wonder Man — Season 1",
       "kind": "Series",
       "runtime": "~6 hours",
       "bonus": false,
@@ -863,8 +920,10 @@
       "officialUrl": "https://www.marvel.com/tv-shows/wonder-man/1",
       "imageUrl": "https://cdn.marvel.com/content/2x/wonderman_lob_crd_03.jpg",
       "localImage": "./assets/posters/41.jpg",
-      "chronologicalOrder": 41,
-      "releaseDate": "2025-12-01"
+      "chronologicalOrder": 78,
+      "releaseDate": "2026-01-27",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "42",
@@ -873,9 +932,9 @@
       "runtime": "~6 hours",
       "bonus": false,
       "phase": 5,
-      "what": "Matt Murdock returns as Daredevil in a New York where Wilson Fisk is consolidating power and the city's criminal underworld is evolving.",
-      "why": "Reintroduces Daredevil to the MCU proper. The street-level perspective and Kingpin's political ambitions connect to the broader power struggles leading into Doomsday.",
-      "when": "2025 - Before Daredevil: Born Again Season 2",
+      "what": "Matt Murdock returns as a lawyer fighting for justice while Wilson Fisk pursues political power in New York, pulling their old rivalry into the MCU proper.",
+      "why": "This is the proper revival of the Matt-versus-Fisk street-level spine. It pays off earlier MCU bridges through No Way Home, She-Hulk and Echo while moving Kingpin's ambitions toward broader political consequences.",
+      "when": "2025 - After Hawkeye, No Way Home, She-Hulk and Echo. Watch before Daredevil: Born Again Season 2 and One Last Kill.",
       "who": "Charlie Cox as Matt Murdock/Daredevil, Vincent D'Onofrio as Wilson Fisk/Kingpin, Jon Bernthal as Frank Castle/Punisher",
       "officialUrl": "https://www.marvel.com/tv-shows/daredevil-born-again/1",
       "imageUrl": "https://cdn.marvel.com/content/2x/daredevilbornagain_lob_crd_03.jpg",
@@ -885,7 +944,9 @@
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2025-03-04"
+      "releaseDate": "2025-03-04",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "43",
@@ -902,7 +963,9 @@
       "imageUrl": "https://cdn.marvel.com/content/2x/visionquest_lob_crd_01.jpg",
       "localImage": "./assets/posters/43.jpg",
       "chronologicalOrder": 46,
-      "releaseDate": "2026-01-01"
+      "releaseDate": "2026-01-01",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "44",
@@ -922,7 +985,9 @@
       "saga": [
         "spider-man"
       ],
-      "releaseDate": "2026-07-24"
+      "releaseDate": "2026-07-24",
+      "earth": "Earth-96283",
+      "status": "Optional"
     },
     {
       "key": "45",
@@ -939,7 +1004,9 @@
       "imageUrl": "https://cdn.marvel.com/content/2x/avengersdoomsday_lob_mas_mob_02.jpg",
       "localImage": "./assets/posters/45.jpg",
       "chronologicalOrder": 51,
-      "releaseDate": "2026-05-01"
+      "releaseDate": "2026-05-01",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "B1",
@@ -959,7 +1026,9 @@
       "saga": [
         "x-men"
       ],
-      "releaseDate": "2000-07-14"
+      "releaseDate": "2000-07-14",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "B2",
@@ -979,7 +1048,9 @@
       "saga": [
         "x-men"
       ],
-      "releaseDate": "2003-05-02"
+      "releaseDate": "2003-05-02",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "B3",
@@ -999,7 +1070,9 @@
       "saga": [
         "x-men"
       ],
-      "releaseDate": "2014-05-23"
+      "releaseDate": "2014-05-23",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "46",
@@ -1015,8 +1088,10 @@
       "officialUrl": "https://www.marvel.com/tv-shows/agent-carter/1",
       "imageUrl": "https://cdn.marvel.com/content/2x/agentcarters2_lob_crd_03.jpg",
       "localImage": "./assets/posters/46.jpg",
-      "chronologicalOrder": 2,
-      "releaseDate": "2015-01-06"
+      "chronologicalOrder": 6,
+      "releaseDate": "2015-01-06",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "47",
@@ -1025,15 +1100,17 @@
       "runtime": "~3 hours",
       "bonus": false,
       "phase": 5,
-      "what": "Maya Lopez returns to her hometown to confront her past, reconnect with her Native American roots, and face the consequences of her actions in New York.",
-      "why": "Explores the street-level MCU and Native American heritage. Maya's journey connects to the broader themes of identity and legacy that run through Phase 5.",
-      "when": "2026 - After Hawkeye",
-      "who": "Alaqua Cox as Maya Lopez/Echo, Vincent D'Onofrio as Kingpin, Chaske Spencer as Henry Lopez",
+      "what": "Maya Lopez returns home while Wilson Fisk's criminal empire closes in, forcing her to confront her family, her past and the violence that shaped her.",
+      "why": "Kingpin comes back hard here after Hawkeye. Echo reconnects Fisk to the street-level MCU and sets the table for his renewed conflict with Matt Murdock in Daredevil: Born Again.",
+      "when": "2025 - After Hawkeye and before Daredevil: Born Again Season 1.",
+      "who": "Alaqua Cox as Maya Lopez/Echo, Vincent D'Onofrio as Wilson Fisk/Kingpin, Chaske Spencer as Henry Lopez, Zahn McClarnon as William Lopez",
       "officialUrl": "https://www.marvel.com/tv-shows/echo/1",
       "imageUrl": "https://cdn.marvel.com/content/2x/echo_lob_crd_02.jpg",
       "localImage": "./assets/posters/47.jpg",
-      "chronologicalOrder": 44,
-      "releaseDate": "2024-01-10"
+      "chronologicalOrder": 56,
+      "releaseDate": "2024-01-09",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "48",
@@ -1049,8 +1126,10 @@
       "officialUrl": "https://www.marvel.com/tv-shows/agatha-all-along/1",
       "imageUrl": "https://cdn.marvel.com/content/2x/agathaallalong_lob_crd_02.jpg",
       "localImage": "./assets/posters/48.jpg",
-      "chronologicalOrder": 47,
-      "releaseDate": "2024-09-18"
+      "chronologicalOrder": 70,
+      "releaseDate": "2024-09-18",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
     },
     {
       "key": "49",
@@ -1059,10 +1138,10 @@
       "runtime": "~6 hours",
       "bonus": false,
       "phase": 6,
-      "what": "Matt Murdock operates as Daredevil in a New York that is growing increasingly politically unstable, while Kingpin tightens his grip on the city.",
-      "why": "Political chaos as the backdrop for Doomsday. Valentina's network and Kingpin's control of New York form a subplot relevant to the broader power structure. Chronologically the most recent MCU title — set in approximately 2027.",
-      "when": "After Wonder Man, shortly before Spider-Man: Brand New Day.",
-      "who": "Charlie Cox as Matt Murdock/Daredevil, Vincent D'Onofrio as Kingpin.",
+      "what": "Matt Murdock and Wilson Fisk continue their collision course as Fisk's power in New York grows more political and the street-level conflict escalates.",
+      "why": "Extends the same Matt-versus-Fisk trajectory from Born Again Season 1 and keeps the Defenders branch active immediately before the Punisher special and the final Doomsday stretch.",
+      "when": "2026 - After Daredevil: Born Again Season 1 and before The Punisher: One Last Kill.",
+      "who": "Charlie Cox as Matt Murdock/Daredevil, Vincent D'Onofrio as Wilson Fisk/Kingpin",
       "officialUrl": "https://www.marvel.com/tv-shows/daredevil-born-again/2",
       "imageUrl": "https://cdn.marvel.com/content/2x/daredevilbornagains2_lob_crd_01.jpg",
       "localImage": "./assets/posters/49.jpg",
@@ -1071,7 +1150,9 @@
         "multiverse-saga",
         "doomsday"
       ],
-      "releaseDate": "2026-03-01"
+      "releaseDate": "2026-03-01",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "50",
@@ -1084,15 +1165,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "After the murder of his family, Frank Castle is haunted, hunted, and drawn deeper into the criminal underworld where he becomes known as the Punisher.",
-      "why": "Sets up Frank Castle as the street-level vigilante who later returns in Daredevil: Born Again. It gives his violence, grief and code enough context before his MCU re-entry alongside Matt Murdock and Kingpin.",
-      "when": "2017 - Netflix-era street-level story after Frank Castle's earlier appearances and before the Infinity War endpoint.",
+      "what": "Frank Castle, haunted by the murder of his family, is hunted through the criminal underworld and fully becomes the Punisher.",
+      "why": "Frank Castle expands the Defenders world's moral range. His lethal campaign is the sharpest counterweight to Daredevil's no-kill code and gives his later Born Again return more weight.",
+      "when": "2017 - After Daredevil Season 2 and around the post-Defenders Netflix-era fallout.",
       "who": "Jon Bernthal as Frank Castle/The Punisher",
       "officialUrl": "https://www.marvel.com/tv-shows/marvel-s-the-punisher/1",
       "chronologicalOrder": 19.5,
       "localImage": "./assets/posters/50.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/thepunishers1_lob_crd_04.jpg",
-      "releaseDate": "2017-11-17"
+      "releaseDate": "2017-11-17",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "51",
@@ -1105,15 +1188,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Frank Castle has been living quietly on the road until the attempted murder of a young girl pulls him into a conspiracy and forces old and new enemies back into his path.",
-      "why": "Continues Frank Castle's arc toward accepting the Punisher identity. It strengthens the street-level context for his later involvement in Daredevil: Born Again.",
-      "when": "2018 - Later Netflix-era Frank Castle story, best watched after Season 1 and before the post-snap MCU picks up.",
+      "what": "Frank Castle is living quietly on the road until the attempted murder of a young girl pulls him into a new conspiracy and back into a brutal personal war.",
+      "why": "Keeps Frank's story moving after Season 1 and reinforces why he remains the most volatile street-level figure when the MCU later brings him back through Born Again and One Last Kill.",
+      "when": "2019 - After The Punisher Season 1 and before Jessica Jones closes the original Netflix-era branch.",
       "who": "Jon Bernthal as Frank Castle/The Punisher, Giorgia Whigham as Amy Bendix",
       "officialUrl": "https://www.marvel.com/tv-shows/marvel-s-the-punisher/2",
       "chronologicalOrder": 20.5,
       "localImage": "./assets/posters/51.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/thepunishers2_lob_crd_04.jpg",
-      "releaseDate": "2019-01-18"
+      "releaseDate": "2019-01-18",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "52",
@@ -1126,15 +1211,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Jessica Jones works as a private investigator in New York while trying to rebuild her life after trauma, only to be pulled back toward Kilgrave and the people he has damaged.",
-      "why": "Introduces Jessica Jones, one of the core street-level Defenders, and establishes the darker New York corner that later overlaps with Luke Cage, Iron Fist and Daredevil.",
-      "when": "2015 - Netflix-era street-level story after Ant-Man and before Civil War.",
+      "what": "Jessica Jones works as a private investigator with a dark, complicated past, trying to survive trauma while Kilgrave drags her back into the damage he caused.",
+      "why": "Shifts the Defenders lane from martial-arts crime drama to noir and trauma. Jessica broadens this world beyond costume vigilantism and anchors its private-eye, psychological side.",
+      "when": "2015 - Netflix-era street-level story after Ant-Man and before the wider Defenders lineup forms.",
       "who": "Krysten Ritter as Jessica Jones, Mike Colter as Luke Cage, Rachael Taylor as Trish Walker, Carrie-Anne Moss as Jeri Hogarth, David Tennant as Kilgrave",
       "officialUrl": "https://en.wikipedia.org/wiki/Jessica_Jones_season_1",
       "chronologicalOrder": 13.5,
       "localImage": "./assets/posters/52.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/c/c1/Jessica_Jones_season_1_poster.jpg",
-      "releaseDate": "2015-11-20"
+      "releaseDate": "2015-11-20",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "53",
@@ -1147,15 +1234,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Danny Rand returns to New York City after being missing for years and fights the criminal forces corrupting the city with martial arts mastery and the power of the Iron Fist.",
-      "why": "Introduces Danny Rand and completes the core Defenders lineup before the street-level Netflix heroes converge. His mystical training adds a different branch of power to the New York stories.",
-      "when": "2017 - Netflix-era street-level story before the later Punisher and Defenders-adjacent threads.",
-      "who": "Finn Jones as Danny Rand/Iron Fist",
+      "what": "Danny Rand returns to New York after years in K'un-Lun, bringing martial arts, corporate conflict and the mystical power of the Immortal Iron Fist into the street-level world.",
+      "why": "Introduces the final core Defender before the team-up. Danny brings the mystical K'un-Lun mythology into a corner otherwise driven by crime, trauma, law and neighborhood power.",
+      "when": "2017 - After Luke Cage Season 1 and before The Defenders.",
+      "who": "Finn Jones as Danny Rand/Iron Fist, Jessica Henwick as Colleen Wing",
       "officialUrl": "https://www.marvel.com/tv-shows/marvel-s-iron-fist/1",
       "chronologicalOrder": 17.8,
       "localImage": "./assets/posters/53.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/ironfists1_lob_crd_03.jpg",
-      "releaseDate": "2017-03-17"
+      "releaseDate": "2017-03-17",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "54",
@@ -1168,15 +1257,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Jessica Jones keeps working as a private investigator in New York while cases involving people with extraordinary abilities force her to confront the origin of her own powers.",
-      "why": "Deepens Jessica's trauma, powers and relationships after the Defenders era. It keeps the street-level New York thread active before the later Kingpin and Punisher material.",
-      "when": "2018 - Netflix-era street-level story after Season 1 and before the Infinity War endpoint.",
-      "who": "Krysten Ritter as Jessica Jones",
+      "what": "Jessica investigates the origin of her powers while her trauma, family history and relationships keep pulling her deeper into uncomfortable truths.",
+      "why": "Keeps Jessica's emotional and psychological thread moving after The Defenders. It bridges her first season into the final Netflix-era chapter.",
+      "when": "2018 - After The Defenders and before Jessica Jones Season 3.",
+      "who": "Krysten Ritter as Jessica Jones, Rachael Taylor as Trish Walker, Carrie-Anne Moss as Jeri Hogarth, Eka Darville as Malcolm Ducasse",
       "officialUrl": "https://www.marvel.com/tv-shows/marvel-s-jessica-jones/2",
       "chronologicalOrder": 19.6,
       "localImage": "./assets/posters/54.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/jessicajoness2_lob_crd_03.jpg",
-      "releaseDate": "2018-03-08"
+      "releaseDate": "2018-03-08",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "55",
@@ -1189,15 +1280,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Danny Rand and Colleen Wing try to keep peace among New York's warring gangs, while Davos returns after the loss of K'un-Lun and challenges Danny over the legacy of the Iron Fist.",
-      "why": "Continues Danny and Colleen's street-level arc and connects the martial arts side of the Defenders world to Misty Knight and the wider New York criminal network.",
-      "when": "2018 - Netflix-era street-level story after Season 1 and before the post-snap MCU picks up.",
-      "who": "Finn Jones as Danny Rand/Iron Fist",
+      "what": "Danny Rand and Colleen Wing try to keep peace among New York gangs while Davos challenges Danny over K'un-Lun's fall and the duties of the Iron Fist.",
+      "why": "Continues the mystical Defenders thread after the team-up and keeps Danny connected to Colleen, Misty Knight and the wider street-level network.",
+      "when": "2018 - After The Defenders and Luke Cage Season 2, before the original Netflix-era branch winds down.",
+      "who": "Finn Jones as Danny Rand/Iron Fist, Jessica Henwick as Colleen Wing, Simone Missick as Misty Knight, Sacha Dhawan as Davos",
       "officialUrl": "https://www.marvel.com/tv-shows/marvel-s-iron-fist/2",
       "chronologicalOrder": 20.6,
       "localImage": "./assets/posters/55.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/ironfists2_lob_crd_02.jpg",
-      "releaseDate": "2018-09-07"
+      "releaseDate": "2018-09-07",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "56",
@@ -1210,15 +1303,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Jessica Jones faces a new threat while her relationships with Trish Walker, Jeri Hogarth and Malcolm Ducasse push her toward difficult choices about heroism and accountability.",
-      "why": "Closes Jessica's Netflix-era arc and rounds out the Defenders-side street-level context before the MCU later reopens that world through Daredevil, Kingpin and Punisher.",
-      "when": "2018 - Final Netflix-era Jessica Jones story, best watched after Season 2 and before the later street-level MCU revival.",
+      "what": "Jessica faces a new threat while her relationships with Trish, Jeri and Malcolm force hard choices about power, responsibility and what kind of hero she refuses to be.",
+      "why": "Closes Jessica's original run and rounds out the Netflix-era Defenders branch before the MCU later reopens this world through Kingpin, Daredevil and Punisher.",
+      "when": "2019 - Final Jessica Jones season and the closing chapter of the original Netflix-era Defenders branch.",
       "who": "Krysten Ritter as Jessica Jones, Rachael Taylor as Trish Walker, Carrie-Anne Moss as Jeri Hogarth, Eka Darville as Malcolm Ducasse",
       "officialUrl": "https://www.marvel.com/tv-shows/marvel-s-jessica-jones/3",
       "chronologicalOrder": 20.7,
       "localImage": "./assets/posters/56.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/jessicajoness3_lob_crd_04.jpg",
-      "releaseDate": "2019-06-14"
+      "releaseDate": "2019-06-14",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "57",
@@ -1231,15 +1326,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Luke Cage tries to rebuild his life in Harlem after gaining super strength and unbreakable skin, but local crime and corruption pull him into becoming a reluctant neighborhood hero.",
-      "why": "Introduces Luke Cage's Harlem story after his Jessica Jones debut and fills in another core Defender. It also expands the New York street-level world through Misty Knight, Claire Temple and Harlem's criminal power structure.",
-      "when": "2016 - Netflix-era street-level story after Jessica Jones Season 1 and around the post-Civil War New York period.",
+      "what": "Luke Cage becomes Harlem's bulletproof protector after gaining super strength and unbreakable skin, facing criminals and civic pressure in a neighborhood where power is personal.",
+      "why": "Moves the Defenders lane into Harlem and community responsibility. Luke's story is less about rooftop vigilantism and more about protecting a neighborhood that knows exactly who he is.",
+      "when": "2016 - After Jessica Jones Season 1 and before Iron Fist Season 1 and The Defenders.",
       "who": "Mike Colter as Luke Cage, Mahershala Ali as Cornell Stokes/Cottonmouth, Simone Missick as Misty Knight, Theo Rossi as Shades, Rosario Dawson as Claire Temple, Alfre Woodard as Mariah Dillard",
       "officialUrl": "https://en.wikipedia.org/wiki/Luke_Cage_season_1",
       "chronologicalOrder": 14.5,
       "localImage": "./assets/posters/57.jpg",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/en/3/37/Luke_Cage_season_1_poster.jpeg",
-      "releaseDate": "2016-09-30"
+      "releaseDate": "2016-09-30",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "58",
@@ -1252,15 +1349,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Luke Cage is now a free man and reluctant hero trying to keep Harlem safe in a city where everyone knows his name and every criminal faction wants a piece of the neighborhood.",
-      "why": "Continues Luke's Harlem arc and the Defenders-side street-level network before the later MCU revival through Daredevil, Kingpin and Punisher.",
-      "when": "2018 - Netflix-era street-level story after Season 1 and before the post-snap MCU picks up.",
-      "who": "Mike Colter as Luke Cage",
+      "what": "Luke Cage tries to protect Harlem as a public hero while questions of leadership, legitimacy and criminal power gather around him.",
+      "why": "Keeps Luke's story grounded in Harlem while widening the stakes around what it means to protect a community once power starts circling it.",
+      "when": "2018 - After The Defenders and before Iron Fist Season 2.",
+      "who": "Mike Colter as Luke Cage, Simone Missick as Misty Knight, Alfre Woodard as Mariah Dillard, Theo Rossi as Shades",
       "officialUrl": "https://www.marvel.com/tv-shows/marvel-s-luke-cage/2",
       "chronologicalOrder": 19.7,
       "localImage": "./assets/posters/58.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/lukecages2_lob_crd_03.jpg",
-      "releaseDate": "2018-06-22"
+      "releaseDate": "2018-06-22",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "59",
@@ -1273,15 +1372,17 @@
         "infinity-saga",
         "doomsday"
       ],
-      "what": "Daredevil, Jessica Jones, Luke Cage and Iron Fist reluctantly come together in New York City when their separate battles collide around a threat none of them can stop alone.",
-      "why": "This is the actual Defenders team-up, joining the four Netflix-era street-level heroes before the later solo fallout and the MCU's renewed focus on Daredevil, Kingpin and Punisher.",
-      "when": "2017 - Netflix-era crossover after the first Daredevil, Jessica Jones, Luke Cage and Iron Fist setup seasons.",
+      "what": "Daredevil, Jessica Jones, Luke Cage and Iron Fist reluctantly team up when their separate battles converge around a threat to New York City.",
+      "why": "This is the Defenders convergence point. It proves the solitary heroes are stronger together and marks the ensemble payoff for the Netflix-era setup seasons.",
+      "when": "2017 - After the first Daredevil, Jessica Jones, Luke Cage and Iron Fist setup seasons; before the later solo fallout.",
       "who": "Charlie Cox as Matt Murdock/Daredevil, Krysten Ritter as Jessica Jones, Mike Colter as Luke Cage, Finn Jones as Danny Rand/Iron Fist",
       "officialUrl": "https://www.marvel.com/tv-shows/marvel-s-the-defenders/1",
       "chronologicalOrder": 18.5,
       "localImage": "./assets/posters/59.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/defenderss1_lob_crd_03.jpg",
-      "releaseDate": "2017-08-18"
+      "releaseDate": "2017-08-18",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "60",
@@ -1294,15 +1395,17 @@
         "multiverse-saga",
         "doomsday"
       ],
-      "what": "Frank Castle returns in a Marvel Television Special Presentation centered on the Punisher after his renewed MCU street-level presence.",
-      "why": "Continues Jon Bernthal's Frank Castle after Daredevil: Born Again and keeps the Punisher thread active in the final street-level stretch before Doomsday.",
-      "when": "2026 - After Daredevil: Born Again, as a Marvel Television Special Presentation on Disney+.",
+      "what": "Frank Castle returns in a Marvel Television Special Presentation after his renewed MCU street-level presence in Daredevil: Born Again.",
+      "why": "The newest Defenders-adjacent Frank Castle entry on Marvel's own site. It carries Jon Bernthal's Punisher forward after Born Again and keeps that street-level thread alive before Doomsday.",
+      "when": "2026 - After Daredevil: Born Again Season 2, streaming as a Marvel Television Special Presentation on Disney+.",
       "who": "Jon Bernthal as Frank Castle/The Punisher",
       "officialUrl": "https://www.marvel.com/tv-shows/the-punisher-one-last-kill/1",
       "chronologicalOrder": 49.5,
       "localImage": "./assets/posters/60.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/thepunisheronelastkill_lob_crd_01.jpg",
-      "releaseDate": "2026-05-12"
+      "releaseDate": "2026-05-12",
+      "earth": "Netflix Defenders Saga",
+      "status": "Optional"
     },
     {
       "key": "SM1",
@@ -1319,10 +1422,12 @@
       "when": "2002 - Raimi universe origin story. Best watched before No Way Home as legacy context for Tobey Maguire's Peter Parker and Norman Osborn/Green Goblin.",
       "who": "Tobey Maguire as Peter Parker/Spider-Man, Kirsten Dunst as Mary Jane Watson, Willem Dafoe as Norman Osborn/Green Goblin, James Franco as Harry Osborn, Cliff Robertson as Uncle Ben, Rosemary Harris as Aunt May",
       "officialUrl": "https://www.marvel.com/movies/spider-man",
-      "chronologicalOrder": 28.1,
+      "chronologicalOrder": 1,
       "localImage": "./assets/posters/SM1.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/spider-man_lob_crd_01.jpg",
-      "releaseDate": "2002-05-03"
+      "releaseDate": "2002-05-03",
+      "earth": "Earth-96283",
+      "status": "Optional"
     },
     {
       "key": "SM2",
@@ -1339,10 +1444,12 @@
       "when": "2004 - Raimi universe continuation. Watch after Spider-Man and before No Way Home for Doctor Octopus and mature-Peter context.",
       "who": "Tobey Maguire as Peter Parker/Spider-Man, Kirsten Dunst as Mary Jane Watson, Alfred Molina as Otto Octavius/Doctor Octopus, James Franco as Harry Osborn, Rosemary Harris as Aunt May, J.K. Simmons as J. Jonah Jameson",
       "officialUrl": "https://www.marvel.com/movies/spider-man-2",
-      "chronologicalOrder": 28.2,
+      "chronologicalOrder": 2,
       "localImage": "./assets/posters/SM2.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/spider-man2_lob_crd_01.jpg",
-      "releaseDate": "2004-06-30"
+      "releaseDate": "2004-06-30",
+      "earth": "Earth-96283",
+      "status": "Optional"
     },
     {
       "key": "SM3",
@@ -1359,10 +1466,12 @@
       "when": "2007 - Raimi trilogy finale. Watch after Spider-Man 2 and before No Way Home to understand where Tobey's Peter emotionally ends up.",
       "who": "Tobey Maguire as Peter Parker/Spider-Man, Kirsten Dunst as Mary Jane Watson, James Franco as Harry Osborn/New Goblin, Thomas Haden Church as Flint Marko/Sandman, Topher Grace as Eddie Brock/Venom, Bryce Dallas Howard as Gwen Stacy",
       "officialUrl": "https://www.marvel.com/movies/spider-man-3",
-      "chronologicalOrder": 28.3,
+      "chronologicalOrder": 3,
       "localImage": "./assets/posters/SM3.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/spider-man3_lob_crd_01.jpg",
-      "releaseDate": "2007-05-04"
+      "releaseDate": "2007-05-04",
+      "earth": "Earth-96283",
+      "status": "Optional"
     },
     {
       "key": "TASM1",
@@ -1379,10 +1488,195 @@
       "when": "2012 - Amazing Spider-Man universe origin story. Watch before No Way Home as setup for Andrew Garfield's Peter Parker and the Lizard.",
       "who": "Andrew Garfield as Peter Parker/Spider-Man, Emma Stone as Gwen Stacy, Rhys Ifans as Dr. Curt Connors/The Lizard, Denis Leary as Captain Stacy, Martin Sheen as Uncle Ben, Sally Field as Aunt May",
       "officialUrl": "https://www.marvel.com/movies/the-amazing-spider-man",
-      "chronologicalOrder": 28.4,
+      "chronologicalOrder": 8,
       "localImage": "./assets/posters/TASM1.jpg",
       "imageUrl": "https://cdn.marvel.com/content/2x/theamazingspider-man_lob_crd_01.jpg",
-      "releaseDate": "2012-07-03"
+      "releaseDate": "2012-07-03",
+      "earth": "Earth-120703",
+      "status": "Optional"
+    },
+    {
+      "key": "TASM2",
+      "title": "The Amazing Spider-Man 2",
+      "kind": "Film",
+      "runtime": "2h 22m",
+      "bonus": false,
+      "phase": null,
+      "saga": [
+        "spider-man"
+      ],
+      "what": "Peter Parker faces new threats as Electro and Harry Osborn's Green Goblin while trying to uncover the truth about his parents and maintain his relationship with Gwen Stacy.",
+      "why": "Completes Andrew Garfield's Spider-Man arc with Gwen Stacy's death, which becomes his defining trauma and motivation in No Way Home. Essential context for understanding his redemption arc.",
+      "when": "2014 - Amazing Spider-Man universe sequel. Watch before No Way Home to understand Andrew Garfield's grief and need for redemption.",
+      "who": "Andrew Garfield as Peter Parker/Spider-Man, Emma Stone as Gwen Stacy, Jamie Foxx as Max Dillon/Electro, Dane DeHaan as Harry Osborn/Green Goblin, Sally Field as Aunt May",
+      "officialUrl": "https://marvel.fandom.com/wiki/The_Amazing_Spider-Man_2_(film)",
+      "chronologicalOrder": 15,
+      "localImage": "./assets/posters/TASM2.jpg",
+      "imageUrl": "https://static.wikia.nocookie.net/marveldatabase/images/5/53/The_Amazing_Spider-Man_2_%28film%29_poster_005.jpg",
+      "releaseDate": "2014-05-02",
+      "earth": "Earth-120703",
+      "status": "Optional"
+    },
+    {
+      "key": "61",
+      "title": "The Falcon and the Winter Soldier",
+      "kind": "Series",
+      "runtime": "~5 hours",
+      "bonus": false,
+      "phase": 4,
+      "saga": [
+        "multiverse-saga",
+        "doomsday"
+      ],
+      "what": "Following the events of Avengers: Endgame, Sam Wilson/Falcon and Bucky Barnes/Winter Soldier team up in a global adventure that tests their abilities and their patience.",
+      "why": "Shows Sam Wilson's journey to becoming the new Captain America, essential for understanding his role in Brave New World. Introduces the Flag-Smashers and explores the legacy of the super-soldier serum.",
+      "when": "2023 - Six months after Endgame. Sam struggles with Steve Rogers' legacy while Bucky seeks redemption.",
+      "who": "Anthony Mackie as Sam Wilson/Falcon, Sebastian Stan as Bucky Barnes/Winter Soldier, Daniel Brühl as Zemo, Emily VanCamp as Sharon Carter, Wyatt Russell as John Walker",
+      "officialUrl": "https://www.marvel.com/tv-shows/the-falcon-and-the-winter-soldier/1",
+      "chronologicalOrder": 46,
+      "localImage": "./assets/posters/61.jpg",
+      "imageUrl": "https://cdn.marvel.com/content/2x/falcws_lob_crd_03.jpg",
+      "releaseDate": "2021-03-19",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
+    },
+    {
+      "key": "62",
+      "title": "Ms. Marvel",
+      "kind": "Series",
+      "runtime": "~4 hours",
+      "bonus": false,
+      "phase": 4,
+      "saga": [
+        "multiverse-saga",
+        "doomsday"
+      ],
+      "what": "Kamala Khan, a Muslim American teenager from Jersey City, discovers she has polymorphic powers and must balance her superhero identity with her family and cultural heritage.",
+      "why": "Introduces Kamala Khan/Ms. Marvel, who becomes a key member of The Marvels team. Her powers connect to the Noor dimension and the Quantum Bands, linking to Captain Marvel's story.",
+      "when": "2025 - Kamala discovers her powers and learns about her family's connection to the Partition of India and the Clandestines.",
+      "who": "Iman Vellani as Kamala Khan/Ms. Marvel, Aramis Knight, Saagar Shaikh, Rish Shah, Zenobia Shroff, Mohan Kapur, Matt Lintz, Yasmeen Fletcher",
+      "officialUrl": "https://www.marvel.com/tv-shows/ms-marvel/1",
+      "chronologicalOrder": 58,
+      "localImage": "./assets/posters/62.jpg",
+      "imageUrl": "https://cdn.marvel.com/content/2x/msmarvel_lob_crd_04.jpg",
+      "releaseDate": "2022-06-08",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
+    },
+    {
+      "key": "63",
+      "title": "She-Hulk: Attorney at Law",
+      "kind": "Series",
+      "runtime": "~6 hours",
+      "bonus": false,
+      "phase": 4,
+      "saga": [
+        "multiverse-saga",
+        "doomsday"
+      ],
+      "what": "Jennifer Walters balances superhuman legal work with life as She-Hulk, crossing paths with Matt Murdock as both a fellow lawyer and a fellow superhero.",
+      "why": "This is the lawyer-first Matt Murdock appearance. It shows Daredevil operating comfortably inside the wider MCU before Born Again brings him back to New York and Fisk.",
+      "when": "2025 - After No Way Home and before Echo and Daredevil: Born Again.",
+      "who": "Tatiana Maslany as Jennifer Walters/She-Hulk, Charlie Cox as Matt Murdock/Daredevil, Mark Ruffalo as Bruce Banner/Hulk, Tim Roth as Emil Blonsky/Abomination, Benedict Wong as Wong",
+      "officialUrl": "https://www.marvel.com/tv-shows/she-hulk-attorney-at-law/1",
+      "chronologicalOrder": 57,
+      "localImage": "./assets/posters/63.jpg",
+      "imageUrl": "https://cdn.marvel.com/content/2x/shehulk_lob_crd_04.jpg",
+      "releaseDate": "2022-08-18",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
+    },
+    {
+      "key": "64",
+      "title": "Secret Invasion",
+      "kind": "Series",
+      "runtime": "~5 hours",
+      "bonus": false,
+      "phase": 5,
+      "saga": [
+        "multiverse-saga",
+        "doomsday"
+      ],
+      "what": "Nick Fury learns of a clandestine invasion of Earth by a faction of shapeshifting Skrulls. He joins allies including Everett Ross, Maria Hill, and Talos to race against time to thwart the invasion.",
+      "why": "Reveals the Skrull infiltration of Earth and shows Fury's struggle with trust. The series has major consequences for the MCU's political landscape and sets up future conflicts.",
+      "when": "2026 - Present-day MCU. Fury returns from space to deal with the Skrull threat on Earth.",
+      "who": "Samuel L. Jackson as Nick Fury, Ben Mendelsohn as Talos, Cobie Smulders as Maria Hill, Martin Freeman as Everett Ross, Kingsley Ben-Adir as Gravik, Emilia Clarke as G'iah, Olivia Colman as Sonya Falsworth",
+      "officialUrl": "https://www.marvel.com/tv-shows/secret-invasion/1",
+      "chronologicalOrder": 65,
+      "localImage": "./assets/posters/64.jpg",
+      "imageUrl": "https://cdn.marvel.com/content/2x/secretinvasion_lob_crd_04.jpg",
+      "releaseDate": "2023-06-21",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
+    },
+    {
+      "key": "65",
+      "title": "Ironheart",
+      "kind": "Series",
+      "runtime": "~6 hours",
+      "bonus": false,
+      "phase": 6,
+      "saga": [
+        "multiverse-saga",
+        "doomsday"
+      ],
+      "what": "Set after Black Panther: Wakanda Forever, Riri Williams returns to Chicago where her genius for building iron suits puts her in conflict with the mysterious Parker Robbins aka The Hood.",
+      "why": "Continues Riri Williams' story from Wakanda Forever and explores the intersection of technology and magic. Sets up her role in future Avengers films.",
+      "when": "2025 - Riri returns to Chicago after her adventures in Wakanda and faces new threats combining tech and mysticism.",
+      "who": "Dominique Thorne as Riri Williams/Ironheart, Anthony Ramos as Parker Robbins/The Hood, Lyric Ross, Alden Ehrenreich, Manny Montana",
+      "officialUrl": "https://www.marvel.com/tv-shows/ironheart/1",
+      "chronologicalOrder": 75,
+      "localImage": "./assets/posters/65.jpg",
+      "imageUrl": "https://cdn.marvel.com/content/2x/ironheart_lob_crd_04.jpg",
+      "releaseDate": "2025-06-24",
+      "earth": "Earth-199999 / Earth-616",
+      "status": "Optional"
+    },
+    {
+      "key": "66",
+      "title": "Loki — Season 1 ★",
+      "kind": "Series",
+      "runtime": "~5 hours",
+      "bonus": false,
+      "phase": 4,
+      "saga": [
+        "multiverse-saga",
+        "doomsday"
+      ],
+      "what": "The mercurial villain Loki resumes his role as the God of Mischief after the events of Avengers: Endgame. A variant version of Loki is captured by the Time Variance Authority and discovers the TVA is hiding far more than it lets on.",
+      "why": "Essential for Doomsday. Introduces the TVA, variants, the Sacred Timeline, and what happens when timelines fall out of balance. Sets up the multiverse crisis.",
+      "when": "Outside linear time - After Endgame, Loki escapes with the Tesseract and is captured by the TVA.",
+      "who": "Tom Hiddleston as Loki, Owen Wilson as Mobius, Sophia Di Martino as Sylvie, Gugu Mbatha-Raw as Ravonna Renslayer, Wunmi Mosaku as Hunter B-15",
+      "officialUrl": "https://www.marvel.com/characters/loki",
+      "chronologicalOrder": 47,
+      "localImage": "./assets/posters/66.jpg",
+      "imageUrl": "https://cdn.marvel.com/content/1x/loki_lob_crd_04.jpg",
+      "releaseDate": "2021-06-09",
+      "earth": "TVA / Multiverse",
+      "status": "ESSENTIAL"
+    },
+    {
+      "key": "67",
+      "title": "Loki — Season 2 ★",
+      "kind": "Series",
+      "runtime": "~5 hours",
+      "bonus": false,
+      "phase": 5,
+      "saga": [
+        "multiverse-saga",
+        "doomsday"
+      ],
+      "what": "Loki finds himself in a battle for the soul of the Time Variance Authority. He navigates an ever-expanding and increasingly dangerous Multiverse in search of Sylvie, Judge Renslayer, Miss Minutes, and the truth of what it means to possess free will and glorious purpose.",
+      "why": "THE most essential series for Doomsday. Season 2 brings Loki to a sacrifice that fundamentally changes the structure of the multiverse - he becomes the living embodiment of the multiverse tree, holding all timelines together. Loki is confirmed for Doomsday.",
+      "when": "Outside linear time - Loki must prevent the collapse of all timelines and makes the ultimate sacrifice.",
+      "who": "Tom Hiddleston as Loki, Sophia Di Martino as Sylvie, Gugu Mbatha-Raw as Ravonna Renslayer, Wunmi Mosaku as Hunter B-15, Owen Wilson as Mobius, Ke Huy Quan as Ouroboros, Jonathan Majors as Victor Timely",
+      "officialUrl": "https://www.marvel.com/tv-shows/loki",
+      "chronologicalOrder": 67,
+      "localImage": "./assets/posters/67.jpg",
+      "imageUrl": "https://cdn.marvel.com/content/2x/lokis2_lob_crd_04.jpg",
+      "releaseDate": "2023-10-05",
+      "earth": "TVA / Multiverse",
+      "status": "ESSENTIAL"
     }
   ]
 }
